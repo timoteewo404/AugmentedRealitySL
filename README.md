@@ -588,9 +588,7 @@ DeafBytes Vision — Echo for Uganda is inspired by the communication technology
 
 ## License
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [Apache License 2.0 License](LICENSE).
 
 
 ---
